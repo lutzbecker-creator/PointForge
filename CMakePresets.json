@@ -1,0 +1,101 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "D:/lb-id/dev/PointForge/pf-build/${presetName}",
+      "toolchainFile": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+      "cacheVariables": {
+        "VCPKG_TARGET_TRIPLET": "x64-windows",
+        "VCPKG_MANIFEST_FEATURES": "io-e57"
+      }
+    },
+    {
+      "name": "win-debug",
+      "inherits": "base",
+      "displayName": "Windows Debug",
+      "architecture": {
+        "value": "x64",
+        "strategy": "external"
+      },
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "win-release",
+      "inherits": "base",
+      "displayName": "Windows Release",
+      "architecture": {
+        "value": "x64",
+        "strategy": "external"
+      },
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo"
+      }
+    },
+    {
+      "name": "vs2026",
+      "displayName": "Visual Studio 2026 Mappe (.sln)",
+      "generator": "Visual Studio 18 2026",
+      "architecture": "x64",
+      "binaryDir": "D:/lb-id/dev/PointForge/pf-build/vs2026",
+      "toolchainFile": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+      "cacheVariables": {
+        "VCPKG_TARGET_TRIPLET": "x64-windows",
+        "VCPKG_MANIFEST_FEATURES": "io-e57"
+      }
+    },
+    {
+      "name": "vs2026-basic",
+      "inherits": "vs2026",
+      "displayName": "Visual Studio 2026 Mappe ohne E57 (nur Qt, VTK, SQLite)",
+      "binaryDir": "D:/lb-id/dev/PointForge/pf-build/vs2026-basic",
+      "cacheVariables": {
+        "VCPKG_MANIFEST_FEATURES": ""
+      }
+    },
+    {
+      "name": "vs2026-full",
+      "inherits": "vs2026",
+      "displayName": "Visual Studio 2026 Mappe mit E57, LAS und PCL",
+      "binaryDir": "D:/lb-id/dev/PointForge/pf-build/vs2026-full",
+      "cacheVariables": {
+        "VCPKG_MANIFEST_FEATURES": "io-e57;io-las;algorithms"
+      }
+    },
+    {
+      "name": "win-debug-full",
+      "inherits": "win-debug",
+      "displayName": "Windows Debug mit E57, LAS und PCL",
+      "cacheVariables": {
+        "VCPKG_MANIFEST_FEATURES": "io-e57;io-las;algorithms"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "win-debug",
+      "configurePreset": "win-debug"
+    },
+    {
+      "name": "win-release",
+      "configurePreset": "win-release"
+    },
+    {
+      "name": "win-debug-full",
+      "configurePreset": "win-debug-full"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "win-debug",
+      "configurePreset": "win-debug",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

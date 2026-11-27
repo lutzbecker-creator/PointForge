@@ -1,0 +1,35 @@
+# Gliederung der Hilfe: je Zeile eine Themen-ID, zwei Leerzeichen je Ebene
+start
+  erste-schritte
+  oberflaeche
+    oberflaeche-anpassen
+    projektbrowser
+    eigenschaften
+    ansicht
+    maus-auswahl
+    ansicht-begrenzen
+    optionen
+    tastenkuerzel
+  projekte
+  import
+  ansicht-360
+    kamerabild-schaerfen
+  registrierung
+    gizmo-gruppen
+    best-fit
+    sollkoordinaten
+    berichte
+    zielmarken
+      zielmarken-vorlagen
+      zielmarken-erkennen
+      zielpunkte
+  koordinatensysteme
+  klassifizierung
+  punkte-bearbeiten
+  schnitte
+    cad-linien
+  rueckgaengig
+  befehlszeile
+    python
+  fehlersuche
+  befehle

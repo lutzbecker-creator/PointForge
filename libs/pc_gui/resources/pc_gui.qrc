@@ -1,0 +1,43 @@
+<RCC>
+    <qresource prefix="/pc/icons">
+        <file alias="axes_off.png">icons/axes_off.png</file>
+        <file alias="axes_on.png">icons/axes_on.png</file>
+        <file alias="color_class.png">icons/color_class.png</file>
+        <file alias="color_height.png">icons/color_height.png</file>
+        <file alias="color_intensity.png">icons/color_intensity.png</file>
+        <file alias="color_normal.png">icons/color_normal.png</file>
+        <file alias="color_reflectance.png">icons/color_reflectance.png</file>
+        <file alias="color_rgb.png">icons/color_rgb.png</file>
+        <file alias="color_scans.png">icons/color_scans.png</file>
+        <file alias="dir_nx.png">icons/dir_nx.png</file>
+        <file alias="dir_ny.png">icons/dir_ny.png</file>
+        <file alias="dir_nz.png">icons/dir_nz.png</file>
+        <file alias="dir_px.png">icons/dir_px.png</file>
+        <file alias="dir_py.png">icons/dir_py.png</file>
+        <file alias="dir_pz.png">icons/dir_pz.png</file>
+        <file alias="grid_off.png">icons/grid_off.png</file>
+        <file alias="grid_on.png">icons/grid_on.png</file>
+        <file alias="horizontal_off.png">icons/horizontal_off.png</file>
+        <file alias="horizontal_on.png">icons/horizontal_on.png</file>
+        <file alias="nonormal_off.png">icons/nonormal_off.png</file>
+        <file alias="nonormal_on.png">icons/nonormal_on.png</file>
+        <file alias="proj_central.png">icons/proj_central.png</file>
+        <file alias="proj_parallel.png">icons/proj_parallel.png</file>
+        <file alias="regen.png">icons/regen.png</file>
+        <file alias="rot_free.png">icons/rot_free.png</file>
+        <file alias="rot_z.png">icons/rot_z.png</file>
+        <file alias="stations_off.png">icons/stations_off.png</file>
+        <file alias="stations_on.png">icons/stations_on.png</file>
+        <file alias="clip_all.png">icons/clip_all.png</file>
+        <file alias="clip_grid.png">icons/clip_grid.png</file>
+        <file alias="clip_overview_on.png">icons/clip_overview_on.png</file>
+        <file alias="clip_overview_off.png">icons/clip_overview_off.png</file>
+        <file alias="clip_view.png">icons/clip_view.png</file>
+        <file alias="clip_box_on.png">icons/clip_box_on.png</file>
+        <file alias="clip_box_off.png">icons/clip_box_off.png</file>
+        <file alias="clip_update.png">icons/clip_update.png</file>
+        <file alias="clip_new.png">icons/clip_new.png</file>
+        <file alias="clip_fromview.png">icons/clip_fromview.png</file>
+        <file alias="zoom_world.png">icons/zoom_world.png</file>
+    </qresource>
+</RCC>
